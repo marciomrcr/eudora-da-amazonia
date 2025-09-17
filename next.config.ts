@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    unoptimized: true, // Para desenvolvimento, permite imagens locais
+  },
 };
 
 export default nextConfig;
