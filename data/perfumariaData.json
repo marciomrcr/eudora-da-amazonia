@@ -1,0 +1,235 @@
+{
+  "title": "Perfumaria Eudora",
+  "subtitle": "Fragrâncias Exclusivas para Todos os Momentos",
+  "description": "Descubra a coleção completa de perfumes Eudora com fragrâncias marcantes e sofisticadas.",
+  "sections": {
+    "feminino": {
+      "title": "Perfumaria Feminina",
+      "subtitle": "Fragrâncias que despertam sua essência",
+      "products": [
+        {
+          "id": "eau-de-parfum",
+          "name": "Eau de Parfum Classic",
+          "description": "Fragrância clássica e elegante com notas florais e amadeiradas para mulheres sofisticadas.",
+          "image": "/perfumaria/feminino/eau-de-parfum.jpg",
+          "notes": {
+            "top": [
+              "Bergamota",
+              "Pêra",
+              "Cassis"
+            ],
+            "heart": [
+              "Rosa",
+              "Jasmim",
+              "Peônia"
+            ],
+            "base": [
+              "Âmbar",
+              "Sândalo",
+              "Almíscar"
+            ]
+          },
+          "category": "floral",
+          "intensity": "moderada",
+          "occasion": "dia e noite",
+          "isBestSeller": true
+        },
+        {
+          "id": "eau-de-parfum-rouge",
+          "name": "Eau de Parfum Rouge",
+          "description": "Fragrância intensa e sensual com notas frutais e orientais para momentos especiais.",
+          "image": "/perfumaria/feminino/eau-de-parfum-rouge.jpg",
+          "notes": {
+            "top": [
+              "Groselha Vermelha",
+              "Mandarina",
+              "Pimenta Rosa"
+            ],
+            "heart": [
+              "Rosa Búlgara",
+              "Violeta",
+              "Íris"
+            ],
+            "base": [
+              "Baunilha",
+              "Patchouli",
+              "Cedro"
+            ]
+          },
+          "category": "oriental",
+          "intensity": "intensa",
+          "occasion": "noite",
+          "isNew": true
+        },
+        {
+          "id": "imense",
+          "name": "Imense",
+          "description": "Fragrância marcante e envolvente que desperta os sentidos com sua composição única.",
+          "image": "/perfumaria/feminino/imense.jpg",
+          "notes": {
+            "top": [
+              "Limão Siciliano",
+              "Maçã Verde",
+              "Aldeídos"
+            ],
+            "heart": [
+              "Magnólia",
+              "Lírio",
+              "Muguet"
+            ],
+            "base": [
+              "Madeira Branca",
+              "Musgo",
+              "Âmbar Branco"
+            ]
+          },
+          "category": "fresh",
+          "intensity": "moderada",
+          "occasion": "dia",
+          "isBestSeller": true
+        },
+        {
+          "id": "la-vitorie-intense",
+          "name": "La Vitoire Intense",
+          "description": "A vitória em forma de fragrância. Perfume poderoso e conquistador para mulheres determinadas.",
+          "image": "/perfumaria/feminino/la-vitorie-intense.jpg",
+          "notes": {
+            "top": [
+              "Frutas Vermelhas",
+              "Champagne",
+              "Litchi"
+            ],
+            "heart": [
+              "Pivônia",
+              "Orquídea",
+              "Frésia"
+            ],
+            "base": [
+              "Cachemira",
+              "Âmbar Cinza",
+              "Madeiras Preciosas"
+            ]
+          },
+          "category": "floral-frutal",
+          "intensity": "intensa",
+          "occasion": "ocasiões especiais",
+          "isNew": true
+        }
+      ]
+    },
+    "masculino": {
+      "title": "Perfumaria Masculina",
+      "subtitle": "Fragrâncias marcantes para homens de atitude",
+      "products": [
+        {
+          "id": "clube6",
+          "name": "Clube 6",
+          "description": "Fragrância exclusiva e sofisticada para homens que buscam distinção e elegância.",
+          "image": "/perfumaria/masculino/clube6.jpg",
+          "notes": {
+            "top": [
+              "Bergamota",
+              "Cardamomo",
+              "Pimenta Preta"
+            ],
+            "heart": [
+              "Lavanda",
+              "Gerânio",
+              "Coentro"
+            ],
+            "base": [
+              "Vetiver",
+              "Sândalo",
+              "Âmbar"
+            ]
+          },
+          "category": "amadeirado",
+          "intensity": "moderada",
+          "occasion": "dia e noite",
+          "isBestSeller": true
+        },
+        {
+          "id": "impresioion-eudora",
+          "name": "Impression Eudora",
+          "description": "Primeira impressão que fica. Fragrância marcante para homens modernos e confiantes.",
+          "image": "/perfumaria/masculino/impresioion-eudora.jpg",
+          "notes": {
+            "top": [
+              "Limão",
+              "Maçã Verde",
+              "Hortelã"
+            ],
+            "heart": [
+              "Lavanda",
+              "Tomilho",
+              "Alecrim"
+            ],
+            "base": [
+              "Cedro",
+              "Musgo de Carvalho",
+              "Almíscar"
+            ]
+          },
+          "category": "fresh",
+          "intensity": "moderada",
+          "occasion": "dia",
+          "isNew": true
+        },
+        {
+          "id": "impresioion-audaz",
+          "name": "Impression Audaz",
+          "description": "Para homens audazes e determinados. Fragrância intensa que marca presença.",
+          "image": "/perfumaria/masculino/impresioion-audaz.jpg",
+          "notes": {
+            "top": [
+              "Toranja",
+              "Pimenta Rosa",
+              "Elemi"
+            ],
+            "heart": [
+              "Noz-moscada",
+              "Cardamomo",
+              "Cipreste"
+            ],
+            "base": [
+              "Âmbar",
+              "Patchouli",
+              "Madeira de Gaiac"
+            ]
+          },
+          "category": "oriental",
+          "intensity": "intensa",
+          "occasion": "noite",
+          "isBestSeller": true
+        },
+        {
+          "id": "volpe",
+          "name": "Volpe",
+          "description": "Fragrância única e envolvente para homens que não passam despercebidos.",
+          "image": "/perfumaria/masculino/Volpe.jpg",
+          "notes": {
+            "top": [
+              "Abacaxi",
+              "Cassis",
+              "Maçã"
+            ],
+            "heart": [
+              "Rosa",
+              "Bétula",
+              "Patchouli"
+            ],
+            "base": [
+              "Musgo de Carvalho",
+              "Âmbar Cinza",
+              "Almíscar"
+            ]
+          },
+          "category": "frutal-amadeirado",
+          "intensity": "intensa",
+          "occasion": "ocasiões especiais",
+          "isNew": true
+        }
+      ]
+    }
+  }
+}

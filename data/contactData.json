@@ -1,0 +1,39 @@
+{
+  "contact": {
+    "whatsapp": "5591984248723",
+    "instagram": "@elaine_eudorabelem",
+    "instagramUrl": "https://instagram.com/elaine_eudorabelem",
+    "email": "contato@eudorabelem.com.br",
+    "phone": "(91) 98424-8723",
+    "address": {
+      "street": "Av. Presidente Vargas, 1000",
+      "city": "Belém",
+      "state": "PA",
+      "zipCode": "66017-000",
+      "country": "Brasil"
+    }
+  },
+  "businessHours": {
+    "weekdays": "Segunda a Sexta: 9h às 18h",
+    "saturday": "Sábado: 9h às 14h",
+    "sunday": "Domingo: Fechado"
+  },
+  "socialMedia": [
+    {
+      "platform": "WhatsApp",
+      "handle": "5591984248723",
+      "url": "https://wa.me/5591984248723",
+      "icon": "FaWhatsapp",
+      "color": "#25D366",
+      "primary": true
+    },
+    {
+      "platform": "Instagram",
+      "handle": "@elaine_eudorabelem",
+      "url": "https://instagram.com/elaine_eudorabelem",
+      "icon": "FaInstagram",
+      "color": "#E4405F",
+      "primary": true
+    }
+  ]
+}

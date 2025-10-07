@@ -1,0 +1,80 @@
+{
+  "heroSlides": [
+    {
+      "id": 1,
+      "image": "/hero/gelato-instance.jpg",
+      "title": "LANÇAMENTO",
+      "subtitle": "INSTANCE & BACIO di LATTE",
+      "description": "cremoso como gelato",
+      "flavor": "Vanilla Caramel & Pistacchio",
+      "buttonText": "EXPERIMENTE",
+      "discount": "ATÉ 30% OFF",
+      "isLaunch": true
+    },
+    {
+      "id": 2,
+      "image": "/hero/siage-cronology.jpg",
+      "title": "SIÀGE",
+      "subtitle": "PRO CRONOLOGY",
+      "description": "Beleza que inspira, natureza que encanta",
+      "flavor": "Essências da Floresta",
+      "buttonText": "DESCUBRA",
+      "discount": "NOVIDADE",
+      "isLaunch": false
+    },
+    {
+      "id": 3,
+      "image": "/hero/eau-de-parfum.jpg",
+      "title": "PERFUMARIA",
+      "subtitle": "FRAGRÂNCIAS EXCLUSIVAS",
+      "description": "Desperte seus sentidos",
+      "flavor": "Notas Florais & Amadeiradas",
+      "buttonText": "EXPLORE",
+      "discount": "LANÇAMENTO",
+      "isLaunch": false
+    },
+    {
+      "id": 4,
+      "image": "/hero/make.jpg",
+      "title": "MAKE BÁSICA",
+      "subtitle": "DICAS DE BELEZA",
+      "description": "Transforme seu visual com nossas dicas de maquiagem",
+      "flavor": "Tons Neutros & Vibrantes",
+      "buttonText": "VEJA MAIS",
+      "discount": "OFERTAS ESPECIAIS",
+      "isLaunch": false
+    },
+    {
+      "id": 5,
+      "image": "/hero/cuidados-pele.jpg",
+      "title": "CUIDADOS COM A PELE",
+      "subtitle": "ROTINA DE SKINCARE",
+      "description": "Cuide da sua pele com produtos naturais e eficazes",
+      "flavor": "Ingredientes Naturais & Orgânicos",
+      "buttonText": "COMECE AGORA",
+      "discount": "PROMOÇÕES EXCLUSIVAS",
+      "isLaunch": false
+    },
+    {
+      "id": 6,
+      "image": "/hero/siage-liso-intenso.jpg",
+      "title": "SIÀGE",
+      "subtitle": "LISO INTENSO",
+      "description": "Beleza que inspira, natureza que encanta",
+      "flavor": "Essências da Floresta",
+      "buttonText": "DESCUBRA",
+      "discount": "NOVIDADE",
+      "isLaunch": false
+    }
+  ],
+  "contact": {
+    "whatsapp": "5591984248723",
+    "instagram": "@elaine_eudorabelem",
+    "instagramUrl": "https://instagram.com/elaine_eudorabelem"
+  },
+  "brand": {
+    "name": "Beleza Eudora Belém",
+    "tagline": "Beleza que Inspira",
+    "description": "Descubra a linha completa Eudora do Boticário com produtos de beleza únicos, inspirados na riqueza da Amazônia brasileira."
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "title": "Siàge Cuidados Capilares",
+  "subtitle": "A Beleza dos Seus Cabelos Desperta com a Força da Natureza",
+  "description": "Descubra a linha completa Siàge com tecnologia avançada e ingredientes naturais da Amazônia para todos os tipos de cabelo.",
+  "products": [
+    {
+      "id": "siage-cronology",
+      "name": "Siàge Pro Cronology",
+      "description": "Tratamento anti-idade capilar que restaura a juventude dos fios com tecnologia avançada e extratos da Amazônia.",
+      "image": "/cabelos/siage-cronology.jpg",
+      "hairType": [
+        "todos os tipos",
+        "cabelos maduros"
+      ],
+      "mainBenefit": "Anti-idade capilar",
+      "keyIngredients": [
+        "Açaí",
+        "Castanha do Pará",
+        "Óleo de Buriti"
+      ],
+      "benefits": [
+        "Restaura a juventude dos fios",
+        "Reduz sinais de envelhecimento",
+        "Fortalece e revitaliza",
+        "Brilho intenso e duradouro"
+      ],
+      "category": "tratamento anti-idade",
+      "line": "cronology",
+      "isBestSeller": true,
+      "isNew": false
+    },
+    {
+      "id": "siage-cronology-curvas",
+      "name": "Siàge Pro Cronology Curvas",
+      "description": "Fórmula especializada para cabelos cacheados e crespos que define cachos e combate o envelhecimento capilar.",
+      "image": "/cabelos/siage-cronology-curvas.jpg",
+      "hairType": [
+        "cacheados",
+        "crespos",
+        "ondulados"
+      ],
+      "mainBenefit": "Definição de cachos + Anti-idade",
+      "keyIngredients": [
+        "Açaí",
+        "Pracaxi",
+        "Murumuru"
+      ],
+      "benefits": [
+        "Define cachos naturalmente",
+        "Combate frizz e ressecamento",
+        "Nutre profundamente",
+        "Realça textura natural"
+      ],
+      "category": "cachos e crespos",
+      "line": "cronology",
+      "isBestSeller": false,
+      "isNew": true
+    },
+    {
+      "id": "siage-liso-intenso",
+      "name": "Siàge Liso Intenso",
+      "description": "Alinhamento intensivo que proporciona fios super lisos e disciplinados por muito mais tempo.",
+      "image": "/cabelos/siage-liso-intenso.jpg",
+      "hairType": [
+        "ondulados",
+        "cacheados",
+        "rebeldes"
+      ],
+      "mainBenefit": "Alisamento intensivo",
+      "keyIngredients": [
+        "Óleo de Argan",
+        "Queratina",
+        "Aminoácidos"
+      ],
+      "benefits": [
+        "Alinhamento duradouro",
+        "Reduz volume excessivo",
+        "Controla frizz",
+        "Maciez extrema"
+      ],
+      "category": "alisamento",
+      "line": "liso intenso",
+      "isBestSeller": true,
+      "isNew": false
+    },
+    {
+      "id": "siage-nutri-rose",
+      "name": "Siàge Nutri Rose",
+      "description": "Nutrição profunda com óleo de rosa mosqueta que repara e hidrata cabelos ressecados e danificados.",
+      "image": "/cabelos/siage-nutriRose.jpg",
+      "hairType": [
+        "ressecados",
+        "danificados",
+        "porosos"
+      ],
+      "mainBenefit": "Nutrição profunda",
+      "keyIngredients": [
+        "Óleo de Rosa Mosqueta",
+        "Vitamina E",
+        "Ômega 3"
+      ],
+      "benefits": [
+        "Nutrição intensa",
+        "Reparação de danos",
+        "Hidratação profunda",
+        "Cabelos sedosos"
+      ],
+      "category": "nutrição",
+      "line": "nutri rose",
+      "isBestSeller": true,
+      "isNew": false
+    },
+    {
+      "id": "kit-siage-nutri-acid-complex",
+      "name": "Kit Siàge Nutri Acid Complex",
+      "description": "Kit completo com tecnologia de ácidos que reconstrói a fibra capilar e restaura cabelos químicamente tratados.",
+      "image": "/cabelos/kit-siage-nutri-acid-complex.jpg",
+      "hairType": [
+        "quimicamente tratados",
+        "muito danificados"
+      ],
+      "mainBenefit": "Reconstrução capilar",
+      "keyIngredients": [
+        "Complexo de Ácidos",
+        "Proteínas",
+        "Ceramidas"
+      ],
+      "benefits": [
+        "Reconstrói fibra capilar",
+        "Fortalece fios fragilizados",
+        "Restaura elasticidade",
+        "Previne quebra"
+      ],
+      "category": "reconstrução",
+      "line": "nutri acid",
+      "isBestSeller": false,
+      "isNew": true
+    },
+    {
+      "id": "siage-regeneracao-pos-quimica",
+      "name": "Siàge Regeneração Pós-Química",
+      "description": "Tratamento especializado para cabelos que passaram por processos químicos, restaurando saúde e vitalidade.",
+      "image": "/cabelos/siage-regeneracao-pos-quimica.jpg",
+      "hairType": [
+        "quimicamente tratados",
+        "descoloridos",
+        "alisados"
+      ],
+      "mainBenefit": "Regeneração pós-química",
+      "keyIngredients": [
+        "Complexo Regenerador",
+        "Aminoácidos",
+        "Vitaminas"
+      ],
+      "benefits": [
+        "Regenera após química",
+        "Fortalece fios fragilizados",
+        "Restaura resistência",
+        "Equilibra pH capilar"
+      ],
+      "category": "pós-química",
+      "line": "regeneração",
+      "isBestSeller": true,
+      "isNew": false
+    },
+    {
+      "id": "siage-resgate-imediato",
+      "name": "Siàge Resgate Imediato",
+      "description": "SOS capilar para emergências que oferece reparação instantânea para cabelos extremamente danificados.",
+      "image": "/cabelos/siage-resgate-imediato.jpg",
+      "hairType": [
+        "extremamente danificados",
+        "ressecados",
+        "quebrados"
+      ],
+      "mainBenefit": "Reparação instantânea",
+      "keyIngredients": [
+        "Complexo SOS",
+        "Proteínas Hidrolisadas",
+        "Óleos Essenciais"
+      ],
+      "benefits": [
+        "Reparação imediata",
+        "Recupera fios danificados",
+        "Fortalecimento instantâneo",
+        "Emergência capilar"
+      ],
+      "category": "SOS capilar",
+      "line": "resgate",
+      "isBestSeller": false,
+      "isNew": true
+    }
+  ],
+  "hairTypes": [
+    {
+      "id": "todos",
+      "name": "Todos os Tipos",
+      "icon": "✨",
+      "description": "Produtos versáteis para qualquer tipo de cabelo"
+    },
+    {
+      "id": "cacheados",
+      "name": "Cacheados/Crespos",
+      "icon": "🌀",
+      "description": "Definição e cuidado para cachos naturais"
+    },
+    {
+      "id": "lisos",
+      "name": "Lisos/Ondulados",
+      "icon": "💫",
+      "description": "Alinhamento e controle para fios disciplinados"
+    },
+    {
+      "id": "danificados",
+      "name": "Danificados",
+      "icon": "🔧",
+      "description": "Reparação e reconstrução para cabelos fragilizados"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Cronograma Capilar",
+      "description": "Alterne entre hidratação, nutrição e reconstrução para manter seus cabelos sempre saudáveis."
+    },
+    {
+      "title": "Proteção Térmica",
+      "description": "Sempre use protetor térmico antes de usar ferramentas de calor como secador e chapinha."
+    },
+    {
+      "title": "Corte Regular",
+      "description": "Aparar as pontas a cada 2-3 meses ajuda a manter o cabelo saudável e com crescimento uniforme."
+    }
+  ]
+}

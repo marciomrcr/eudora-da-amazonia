@@ -1,0 +1,119 @@
+{
+  "title": "Cuidados para a Pele",
+  "subtitle": "Produtos Profissionais para Sua Rotina de Beleza",
+  "description": "Descubra os melhores produtos da Eudora para cuidar da sua pele com eficácia e qualidade profissional.",
+  "products": [
+    {
+      "id": "kit-neodermo",
+      "name": "Kit Neodermo Professional",
+      "description": "Kit completo de tratamento profissional para renovação e rejuvenescimento da pele.",
+      "image": "/cuidados-pele/kit-neodermo.jpg",
+      "benefits": [
+        "Renovação celular",
+        "Reduz rugas e linhas de expressão",
+        "Uniformiza o tom da pele",
+        "Hidratação profunda"
+      ],
+      "category": "kit",
+      "isBestSeller": true
+    },
+    {
+      "id": "kit-facial",
+      "name": "Kit Facial Completo",
+      "description": "Kit com produtos essenciais para uma rotina completa de cuidados faciais.",
+      "image": "/cuidados-pele/kit-facial.jpg",
+      "benefits": [
+        "Limpeza profunda",
+        "Hidratação balanceada",
+        "Cuidado completo",
+        "Pele radiante"
+      ],
+      "category": "kit",
+      "isNew": true
+    },
+    {
+      "id": "kit-corporal",
+      "name": "Kit Cuidados Corporais Premium",
+      "description": "Kit completo para cuidados corporais com hidratação intensiva e nutrição profunda.",
+      "image": "/cuidados-pele/kit-corporal.jpg",
+      "benefits": [
+        "Hidratação 48h",
+        "Nutrição profunda",
+        "Pele macia e sedosa",
+        "Fragrância envolvente"
+      ],
+      "category": "kit",
+      "isBestSeller": true
+    },
+    {
+      "id": "serum-preenchedor",
+      "name": "Sérum Preenchedor Anti-Idade",
+      "description": "Sérum intensivo com ação preenchedora que reduz visivelmente os sinais do tempo.",
+      "image": "/cuidados-pele/serum-preenchedor.jpg",
+      "benefits": [
+        "Ação preenchedora instantânea",
+        "Reduz rugas profundas",
+        "Firmeza e elasticidade",
+        "Textura sedosa"
+      ],
+      "category": "serum",
+      "isNew": true
+    },
+    {
+      "id": "serum-vitamin-c",
+      "name": "Sérum Vitamina C Iluminador",
+      "description": "Sérum concentrado com vitamina C que ilumina e protege a pele dos radicais livres.",
+      "image": "/cuidados-pele/serum.jpg",
+      "benefits": [
+        "Ação antioxidante",
+        "Ilumina a pele",
+        "Previne o envelhecimento",
+        "Uniformiza o tom"
+      ],
+      "category": "serum",
+      "isBestSeller": true
+    },
+    {
+      "id": "neodermo-gel-hidratante",
+      "name": "Neodermo Gel Hidratante",
+      "description": "Gel hidratante com tecnologia avançada para hidratação intensa e duradoura.",
+      "image": "/cuidados-pele/neodermo-gel-hidratante.jpg",
+      "benefits": [
+        "Hidratação instantânea",
+        "Textura gel refrescante",
+        "Absorção rápida",
+        "Pele nutrida"
+      ],
+      "category": "tratamento",
+      "isNew": true
+    },
+    {
+      "id": "protetor-dermo-etage",
+      "name": "Protetor Solar Dermo Etage",
+      "description": "Protetor solar facial com alta proteção e cuidados anti-idade integrados.",
+      "image": "/cuidados-pele/Protetor-dermo-etage.jpg",
+      "benefits": [
+        "Proteção solar FPS alto",
+        "Ação anti-idade",
+        "Base para maquiagem",
+        "Proteção UVA/UVB"
+      ],
+      "category": "tratamento",
+      "isBestSeller": true
+    },
+    {
+      "id": "protetor-dermo",
+      "name": "Protetor Solar Dermo",
+      "description": "Protetor solar corporal com fórmula resistente à água e suor.",
+      "image": "/cuidados-pele/Protetor-dermo.jpg",
+      "benefits": [
+        "Proteção corporal completa",
+        "Resistente à água",
+        "Fórmula não oleosa",
+        "Proteção duradoura"
+      ],
+      "category": "tratamento",
+      "isNew": true
+    }
+  ]
+}

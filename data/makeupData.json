@@ -1,0 +1,129 @@
+{
+  "title": "Maquiagem Eudora",
+  "subtitle": "Cores que Realçam Sua Beleza Natural",
+  "description": "Descubra a linha completa de maquiagem Eudora com produtos de alta qualidade e cores vibrantes para todos os momentos.",
+  "products": [
+    {
+      "id": "batom-glam-kiss-me",
+      "name": "Batom Glam Kiss Me",
+      "description": "Batom cremoso com acabamento acetinado que proporciona cor intensa e hidratação duradoura.",
+      "image": "/make/batom-glam-kiss-me.jpg",
+      "category": "batom",
+      "subcategory": "cremoso",
+      "finish": "acetinado",
+      "coverage": "alta",
+      "duration": "8 horas",
+      "features": [
+        "Fórmula hidratante",
+        "Cor intensa e vibrante",
+        "Longa duração",
+        "Acabamento acetinado"
+      ],
+      "shades": [
+        "Rosa Nude",
+        "Vermelho Clássico",
+        "Rosa Intenso"
+      ],
+      "skinType": "todos os tipos",
+      "isBestSeller": true,
+      "isNew": false
+    },
+    {
+      "id": "batom-glam-matte-tint",
+      "name": "Batom Glam Matte Tint",
+      "description": "Batom líquido com acabamento matte que oferece cor intensa sem ressecar os lábios.",
+      "image": "/make/batom-glam-matte-tint.jpg",
+      "category": "batom",
+      "subcategory": "líquido matte",
+      "finish": "matte",
+      "coverage": "alta",
+      "duration": "12 horas",
+      "features": [
+        "Acabamento matte perfeito",
+        "Não resseca os lábios",
+        "Prova de transferência",
+        "Aplicação precisa"
+      ],
+      "shades": [
+        "Nude Rosé",
+        "Terracota",
+        "Vermelho Matte"
+      ],
+      "skinType": "todos os tipos",
+      "isBestSeller": false,
+      "isNew": true
+    },
+    {
+      "id": "batom-liquido-nina-secrets",
+      "name": "Batom Líquido Nina Secrets",
+      "description": "Batom líquido ultra pigmentado com fórmula exclusiva que garante conforto e cor vibrante o dia todo.",
+      "image": "/make/batom-liquido-nina-secrets.jpg",
+      "category": "batom",
+      "subcategory": "líquido",
+      "finish": "cremoso",
+      "coverage": "máxima",
+      "duration": "10 horas",
+      "features": [
+        "Ultra pigmentado",
+        "Fórmula confortável",
+        "Cor vibrante",
+        "Longa fixação"
+      ],
+      "shades": [
+        "Rosa Coral",
+        "Bordô",
+        "Rosa Choque"
+      ],
+      "skinType": "todos os tipos",
+      "isBestSeller": true,
+      "isNew": false
+    },
+    {
+      "id": "batom-nina-secrets",
+      "name": "Batom Nina Secrets",
+      "description": "Batom clássico cremoso com textura sedosa e cores sofisticadas para um look elegante.",
+      "image": "/make/batom-nina-secrets.jpg",
+      "category": "batom",
+      "subcategory": "cremoso clássico",
+      "finish": "cremoso",
+      "coverage": "média-alta",
+      "duration": "6 horas",
+      "features": [
+        "Textura sedosa",
+        "Cores sofisticadas",
+        "Hidratação natural",
+        "Fácil aplicação"
+      ],
+      "shades": [
+        "Nude Elegante",
+        "Rosa Suave",
+        "Vermelho Sofisticado"
+      ],
+      "skinType": "todos os tipos",
+      "isBestSeller": false,
+      "isNew": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "batom",
+      "name": "Batons",
+      "icon": "💋",
+      "description": "Cores vibrantes e duradouras para todos os momentos"
+    }
+  ],
+  "tips": [
+    {
+      "title": "Dica de Aplicação",
+      "description": "Para um acabamento perfeito, esfolie os lábios antes da aplicação e use um delineador labial."
+    },
+    {
+      "title": "Combinação Perfeita",
+      "description": "Para looks do dia, opte por tons nude. Para a noite, aposte em vermelhos e tons mais intensos."
+    },
+    {
+      "title": "Durabilidade",
+      "description": "Para maior fixação, aplique o batom, retire o excesso com um lenço e aplique novamente."
+    }
+  ]
+}
